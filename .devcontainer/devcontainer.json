@@ -13,7 +13,7 @@
 	"customizations": {
 		"vscode": {
 			"settings": {
-				"java.home": "/docker-java-home"
+				"java.jdt.ls.java.home": "/docker-java-home"
 			},
 			"extensions": [
 				"vscjava.vscode-java-pack",
@@ -23,9 +23,10 @@
 			]
 		}
 	},
-	"features": {
+	/*"features": {
 		"ghcr.io/snebjorn/devcontainer-feature/chromium:latest": {}
 	},
+	*/
 	"remoteUser": "vscode",
 	"onCreateCommand": "echo PS1='\"$ \"' >> ~/.bashrc" //Set Terminal Prompt to $
 }
